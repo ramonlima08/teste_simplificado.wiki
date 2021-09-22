@@ -6,7 +6,7 @@ Nenhuma rota web foi configurada para este projeto
 
 ### Rotas API
 Rotas sem autenticação
-* [POST] - ['/api/user/register'](https://github.com/ramonlima08/teste_simplificado/wiki/%5BPOST%5D---'api-user-register')
+* [POST] - ['/api/user/register'](https://github.com/ramonlima08/teste_simplificado/wiki/userRegister)
 * [POST] - '/api/auth/login'
 
 Rotas com autenticação JWT
