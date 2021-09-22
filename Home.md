@@ -22,4 +22,4 @@ Rotas com autenticação JWT
 ### Modelos
 
 * [Modelo Entidade Relacionamento (MER)](https://github.com/ramonlima08/teste_simplificado/wiki/mer)
-* [Modelo de Fluxo de Dados] (https://github.com/ramonlima08/teste_simplificado/wiki/mfd)
+* [Modelo de Fluxo de Dados](https://github.com/ramonlima08/teste_simplificado/wiki/mfd)
