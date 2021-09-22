@@ -3,6 +3,8 @@
 ![1](https://img.shields.io/badge/verbo-POST-blue?style=flat-square)
 
 URL: 'api/user/register'
+
+
 Parâmetros
 ```bash
 {
