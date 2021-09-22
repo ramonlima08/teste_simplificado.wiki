@@ -6,16 +6,16 @@ Nenhuma rota web foi configurada para este projeto
 
 ### Rotas API
 Rotas sem segurança
-* '/api/user/register'
-* '/api/auth/login'
+* [POST] - '/api/user/register'
+* [POST] - '/api/auth/login'
 
 Rotas com autenticação JWT
-* '/api/user/me'
-* '/api/painel/permission'
-* '/api/transaction/history'
-* '/api/transaction/send'
-* '/api/transaction/rollback'
-* '/api/wallet/balance'
-* '/api/wallet/update'
-* '/api/notify/send'
+* [GET] - '/api/user/me'
+* [GET] - '/api/painel/permission'
+* [GET] - '/api/transaction/history'
+* [POST] - '/api/transaction/send'
+* [POST] - '/api/transaction/rollback'
+* [GET] - '/api/wallet/balance'
+* [POST] - '/api/wallet/update'
+* [POST] - '/api/notify/send'
 
