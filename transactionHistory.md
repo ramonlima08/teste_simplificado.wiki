@@ -59,8 +59,8 @@ Retorno sucesso
         {
             "id": 2,
             "transaction_type": 1,
-            "user_id_from": 1,
-            "user_id_to": 2,
+            "user_id_from": 2,
+            "user_id_to": 1,
             "date": "2021-09-21 14:21:33",
             "amount": "150.00",
             "status": 0,
