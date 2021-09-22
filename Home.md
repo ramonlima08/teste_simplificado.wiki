@@ -19,3 +19,7 @@ Rotas com autenticação JWT
 * [POST] - '/api/wallet/update'
 * [POST] - '/api/notify/send'
 
+### Modelos
+
+* Modelo Entidade Relacionamento (MER)
+* Modelo de Fluxo de Dados 
