@@ -38,7 +38,7 @@ Retorno com mensagem de erro:
 ```
 
 Retorno sucesso
-- É retornado o ID da transação, para a view requisitar a [notificação por e-mail|sms](https://github.com/ramonlima08/teste_simplificado/wiki/sendNotification)
+- É retornado o ID da transação, para a view requisitar a [notificação por e-mail|sms](https://github.com/ramonlima08/teste_simplificado/wiki/notifySend)
 
 ```bash
 {
