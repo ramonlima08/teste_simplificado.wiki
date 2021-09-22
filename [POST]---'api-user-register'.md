@@ -8,8 +8,18 @@ URL: 'api/user/register'
 Parâmetros
 ```bash
 {
-    "name": "laravel/laravel",
-    "type": "project",
-    "description": "The Laravel Framework."
+    "name": "Ramon Lima",
+    "email": "ramonlima08@gmail.com",
+    "password": "ramon123456",
+    "user_type" : 1,
+    "cpf_cnpj" : 12345678911
 }
+```
+
+o campo user_type faz referencia a uma tabela de tipos de usuários. O Seeder preenche automaticamente:
+```bash
+[
+    '1' => 'Usuário'
+    '2' => 'Lojista'
+]
 ```
